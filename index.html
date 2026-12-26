@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wulan Bao · Data Analysis & Econometrics</title>
+<meta name="description" content="Wulan Bao: MS in Policy Economics (UIUC). Data cleaning, data quality, econometrics and experiment design with R, SQL, Python, Stata and SAS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1d2330; --muted:#5b6474; --line:#e4e7ec; --bg:#fbfbf9; --card:#ffffff;
+    --accent:#2f5d8a; --accent-soft:#eaf1f8; --tag:#f1f3f6;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;color:var(--ink);background:var(--bg);line-height:1.6;font-size:16px}
+  a{color:var(--accent);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .wrap{max-width:880px;margin:0 auto;padding:0 24px}
+  nav{position:sticky;top:0;background:rgba(251,251,249,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);z-index:10}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+  nav .brand{font-weight:600;color:var(--ink)}
+  nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0;font-size:15px}
+  nav ul a{color:var(--muted)}
+  header{padding:72px 0 48px}
+  h1{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:44px;line-height:1.15;margin:0 0 12px}
+  .lead{font-size:19px;color:var(--muted);max-width:640px;margin:0 0 28px}
+  .buttons{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-block;padding:9px 16px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font-weight:500;font-size:15px}
+  .btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn:hover{text-decoration:none;border-color:var(--accent)}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  h2{font-family:"Source Serif 4",Georgia,serif;font-weight:600;font-size:26px;margin:0 0 20px}
+  .about p{max-width:680px;margin:0 0 12px}
+  .grid{display:grid;gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px}
+  .card h3{margin:0 0 4px;font-size:18px;font-weight:600;line-height:1.35}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 10px}
+  .card p{margin:0 0 10px}
+  .card ul{margin:0 0 12px;padding-left:20px}
+  .card li{margin:3px 0}
+  .tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 0}
+  .tag{background:var(--tag);color:var(--muted);font-size:13px;padding:3px 9px;border-radius:999px}
+  .role{background:var(--accent-soft);border-radius:8px;padding:8px 12px;font-size:14px;margin:10px 0 0}
+  .links{margin-top:12px;font-size:15px;display:flex;gap:16px;flex-wrap:wrap}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+  .skills dt{font-weight:600;margin-top:10px}
+  .skills dd{margin:2px 0 0;color:var(--muted)}
+  .edu p{margin:0 0 4px}
+  footer{padding:32px 0 48px;color:var(--muted);font-size:14px;border-top:1px solid var(--line)}
+  @media (max-width:640px){
+    h1{font-size:34px} header{padding:48px 0 32px}
+    nav ul{gap:14px;font-size:14px} .two{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#top">Wulan Bao</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="resume.pdf">Resume</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header id="top">
+  <div class="wrap">
+    <h1>Wulan Bao</h1>
+    <p class="lead">I turn messy real-world data into clean, consistent datasets and clear answers. MS in Policy Economics from the University of Illinois Urbana-Champaign.</p>
+    <div class="buttons">
+      <a class="btn primary" href="resume.pdf">Resume (PDF)</a>
+      <a class="btn" href="https://github.com/wulanbao">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/wulan-bao-23b587428/">LinkedIn</a>
+      <a class="btn" href="mailto:wulanbao2@gmail.com">Email</a>
+    </div>
+  </div>
+</header>
+
+<section id="about" class="about">
+  <div class="wrap">
+    <h2>About</h2>
+    <p>Most of my work is hands-on with real data: merging survey and regional datasets, checking that each variable means the same thing across sources and years, and building models whose results I can explain.</p>
+    <p>I trained in econometrics and causal inference, and I care about data quality because I have seen how one small inconsistency can change a whole result. I am looking for roles in data analysis, data quality and research.</p>
+    <p>Based in the San Francisco Bay Area, open to relocation.</p>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="grid">
+
+      <article class="card">
+        <h3>Digital Financial Inclusion and the Psychosocial Health of Older Adults in China</h3>
+        <p class="meta">Research, co-authored · under review at <em>AIMS Public Health</em> · Mar 2024 – present</p>
+        <p>Links four waves of CHARLS (2011–2018) to city- and province-level data on digital finance, broadband and hospital resources. Final panel: 78,012 person-year observations of adults 45+. A one-SD increase in digital financial inclusion is associated with a 0.271-point lower CES-D depression score.</p>
+        <p class="role"><strong>My role:</strong> built the analysis panel. Merged Harmonized CHARLS with community location data and city-level digital-finance data; cleaned and renamed 100 wave-specific variables (25 measures × 4 waves) so each means the same thing in every wave; reshaped them into a person-year panel; built the depression measures.</p>
+        <div class="tags"><span class="tag">Stata</span><span class="tag">Panel data</span><span class="tag">Data cleaning</span><span class="tag">Data merging</span></div>
+        <div class="links"><a href="https://github.com/wulanbao/digital-finance-psychosocial-health">Code &amp; abstract →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Does Learning with AI Help or Hurt Skills Once the AI Is Gone?</h3>
+        <p class="meta">ECON 523, Causal Inference &amp; Policy Evaluation · team of 2 · Fall 2026</p>
+        <p>A randomized experiment design for 300 students, where each student learns one module with AI and one without. On course-simulated data, AI access raised unaided test scores by 0.38 SD at week 6 (about 5.4 points out of 100) and 0.18 SD at week 14, almost entirely in coding.</p>
+        <ul>
+          <li>ITT with student and cohort × module fixed effects; 2SLS for minutes of AI use (first-stage F = 1,159)</li>
+          <li>Balance, attrition and spillover checks; IPW and bounds; randomization inference</li>
+          <li>100 Monte Carlo draws: no bias, 95–96% confidence-interval coverage</li>
+        </ul>
+        <p class="role"><strong>My role:</strong> proposed the research question, led most of the design, and wrote most of the R analysis and simulation code. Co-presented with Jingwei Yu.</p>
+        <div class="tags"><span class="tag">R</span><span class="tag">Experiment design</span><span class="tag">Causal inference</span><span class="tag">Simulation</span></div>
+        <div class="links"><a href="https://github.com/wulanbao/ai-access-learning-experiment">Code &amp; slides →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Digital Finance and Depression: Explanation vs. Prediction</h3>
+        <p class="meta">ECON 522 · individual project · Spring 2026</p>
+        <p>Matched CHARLS 2011 and 2018 to a city-level digital finance index (32,900 observations, 121 cities). Compared fixed-effects OLS with LASSO, Ridge and Random Forest on a held-out test set. Richer covariates mattered more than complex algorithms: test MSE fell from 38.0 to 32.5 with added controls, and no machine-learning model beat the full linear model.</p>
+        <div class="tags"><span class="tag">R</span><span class="tag">Stata</span><span class="tag">LASSO / Ridge</span><span class="tag">Random Forest</span><span class="tag">Cross-validation</span></div>
+        <div class="links"><a href="https://github.com/wulanbao/digital-finance-depression-ml">Code &amp; report →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Key Factors Influencing Household Financial Assets in China</h3>
+        <p class="meta">ECON 503 · individual project · Spring 2026</p>
+        <p>Merged household and individual files from the 2019 China Household Finance Survey (57,016 observations). Built the model in seven steps, testing each change with VIF, RESET and joint F-tests, and raised R² from 0.16 to 0.23. Income, a college degree and urban residence are linked to larger financial assets; age follows an inverted U.</p>
+        <div class="tags"><span class="tag">Stata</span><span class="tag">Regression diagnostics</span><span class="tag">Survey data</span></div>
+        <div class="links"><a href="https://github.com/wulanbao/household-financial-assets-chfs">Code &amp; report →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>ESG and Firm Performance: Variable Construction</h3>
+        <p class="meta">FIN 557 · team of 5 · Spring 2026</p>
+        <p>The team tested whether S&amp;P 500 firms with stronger ESG ratings performed better in 2023.</p>
+        <p class="role"><strong>My role:</strong> wrote the variable-construction step in SAS. Profiled the ESG data; built yearly ESG z-scores, log market cap, an E/S/G balance score, ESG terciles and a high-ESG dummy; computed annual returns, volatility and excess returns from daily stock data.</p>
+        <div class="tags"><span class="tag">SAS</span><span class="tag">Variable construction</span><span class="tag">Financial data</span></div>
+        <div class="links"><a href="https://github.com/wulanbao/esg-variable-construction-sas">Code →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Portfolio Backtest: “Optimal on Paper, Optimal in Practice?”</h3>
+        <p class="meta">FIN 559 · team of 5 · Fall 2026</p>
+        <p>A rolling backtest of minimum-variance and maximum-Sharpe portfolios on 9 sector ETFs over 273 out-of-sample months (2004–2026). The minimum-variance portfolio had the lowest volatility (11.5% vs. 14.3–14.7% for benchmarks), while the maximum-Sharpe portfolio lost 31% of its promised Sharpe ratio.</p>
+        <p class="role"><strong>My role:</strong> built the slides for the data, method and first results sections and presented the method. Teammates wrote the Python code.</p>
+        <div class="tags"><span class="tag">Presentation</span><span class="tag">Portfolio analysis</span></div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap two">
+    <div>
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Programming &amp; tools</dt><dd>R, SQL, Python, Stata, SAS, MATLAB, Excel</dd>
+        <dt>Data preparation</dt><dd>Merging data sources, cleaning and validation, variable construction, panel reshaping</dd>
+        <dt>Analysis</dt><dd>Regression and diagnostics, causal inference (ITT, 2SLS, fixed effects), LASSO / Ridge / Random Forest, cross-validation, simulation</dd>
+        <dt>Languages</dt><dd>English, Chinese (native), Mongolian (native)</dd>
+      </dl>
+    </div>
+    <div class="edu">
+      <h2>Education</h2>
+      <p><strong>University of Illinois Urbana-Champaign</strong></p>
+      <p class="meta">MS in Policy Economics, Advanced Econometrics track · GPA 3.96/4.0 · Sep 2025 – Dec 2026</p>
+      <p style="margin-top:14px"><strong>University of Colorado Denver &amp; China Agricultural University</strong></p>
+      <p class="meta">B.A. in Economics, Minor in Math · B.S. in Economics · Sep 2021 – Jul 2025</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">wulanbao2@gmail.com · <a href="https://www.linkedin.com/in/wulan-bao-23b587428/">LinkedIn</a> · <a href="https://github.com/wulanbao">GitHub</a></div>
+</footer>
+
+</body>
+</html>
